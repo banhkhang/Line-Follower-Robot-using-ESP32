@@ -17,10 +17,10 @@
  *         co luat thich nghi theo tai trong m_load tren mat bat sa ban (w_gc = 30 rad/s).
  *      4) Van toc dai danh dinh: v_req = 0.50 m/s (thay vi 0.40 m/s trong SMC_controller14.m).
  *      5) Diem tham chieu dung tai Tram tai hang & Vach ket thuc: TRUNG DIEM
- *         TRUC BANH CHU DONG (cach day cam bien d1 = 55 mm ve phia sau).
+ *         TRUC BANH CHU DONG (cach day cam bien d1 = 55 mm ve phia sau). (O---.---O)
  *      6) Quy uoc kenh dong co (XAC NHAN THUC TE TREN XE):
- *           Motor A (PWMA1/2, IO12/13) = banh PHAI (phia cam bien S7)
- *           Motor B (PWMB1/2, IO16/15) = banh TRAI (phia cam bien S1)
+ *           Motor A (PWMA1/2, IO12/13) = banh PHAI (phia cam bien S7) (O ↑ [X])
+ *           Motor B (PWMB1/2, IO16/15) = banh TRAI (phia cam bien S1) ([X] ↑ O)
  *         Quy uoc he truc SMC (he tay phai ISO): +X tien, +Y sang TRAI, +w re TRAI (CCW).
  *         (Tren PCB, S1 nam ben TRAI ung voi -27 mm trong sensor_service -> tang
  *          vong ngoai dao dau sang +27 mm de dung quy uoc SMC: e2 > 0 -> w > 0 re trai.)
